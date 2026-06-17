@@ -2,7 +2,9 @@
 
 Estudante de Sistemas de Informação, atualmente no 5º período, com conclusão prevista para dezembro de 2027.
 
-Busco estágio em TI, com interesse em desenvolvimento de software, suporte, sistemas, dados e infraestrutura. Tenho experiência prática com projetos web, banco de dados, documentação técnica, deploy de aplicações e uso de ferramentas de IA/LLMs para apoio à produtividade.
+Busco uma oportunidade de estágio em Tecnologia da Informação e estou aberto a atuar em diferentes frentes da área. Tenho experiência prática com desenvolvimento de aplicações web, bancos de dados, documentação técnica, deploy de aplicações e acompanhamento de demandas e usuários.
+
+Atualmente, concentro meus estudos no ecossistema .NET, utilizando C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL, Git, GitHub e Docker.
 
 ## Tecnologias
 
@@ -22,3 +24,4 @@ Sistema web para gestão de ativos de TI, com autenticação, autorização por 
 ## Contato
 
 LinkedIn: https://www.linkedin.com/in/pedrohenrique15/
+E-mail: silvaphp1515@gmail.com
