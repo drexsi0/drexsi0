@@ -1,6 +1,6 @@
 # Pedro Henrique Silva Pereira
 
-Estudante de Sistemas de Informação, atualmente no 5º período, com conclusão prevista para dezembro de 2027.
+Estudante de Sistemas de Informação, atualmente no 6º período, com conclusão prevista para dezembro de 2027.
 
 Busco uma oportunidade de estágio em Tecnologia da Informação e estou aberto a atuar em diferentes frentes da área. Tenho experiência prática com desenvolvimento de aplicações web, bancos de dados, documentação técnica, deploy de aplicações e acompanhamento de demandas e usuários.
 
